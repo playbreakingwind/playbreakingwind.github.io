@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breaking Wind Trailer</title>
+<style>
+body{margin:0;background:#101820;color:#eef1ee;font:18px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:28px 22px 80px}
+nav{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-size:15px}
+a{color:#9cc9ff}
+.lang-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:12px;background:#15212c;border:1px solid #263646;border-radius:12px}
+.lang-pill{appearance:none;border:1px solid #354a5e;background:#101820;color:#d6e2ec;font:600 14px/1 -apple-system,system-ui,sans-serif;padding:9px 13px;border-radius:999px;cursor:pointer}
+.lang-pill.active{background:#ffd24c;color:#101820;border-color:#ffd24c}
+h1{font-size:34px;line-height:1.1;margin:.4em 0 .2em}
+video{display:block;width:100%;height:auto;margin-top:1.2em;background:#000;border-radius:12px}
+small{color:#aab4b8}
+</style>
+<main>
+<nav>
+<a id="back-presskit" href="presskit.html">Press kit</a>
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
+<a href="support.html">Support</a>
+</nav>
+<div id="lang-bar" class="lang-bar" role="group" aria-label="Language selector"></div>
+<h1>Breaking Wind Trailer</h1>
+<small id="lang-note">English</small>
+<video id="trailer-video" controls playsinline preload="metadata" poster="trailer-poster.jpg">
+<source id="trailer-source" src="presskit/trailers/breaking-wind-trailer-en.mp4" type="video/mp4">
+Your browser cannot play this video. <a id="trailer-dl-fallback" href="presskit/trailers/breaking-wind-trailer-en.mp4" download>Download the trailer</a>.
+</video>
+<p><small><a id="trailer-dl" href="presskit/trailers/breaking-wind-trailer-en.mp4" download>Download the trailer (MP4, 9 MB)</a></small></p>
+</main>
+<script>
+(function(){
+  var LANGS = [
+    ["en","English"],["fr","Français"],["de","Deutsch"],["it","Italiano"],
+    ["es-MX","Español (MX)"],["pt-BR","Português (BR)"],["ja","日本語"],
+    ["ko","한국어"],["zh-Hans","简体中文"],["zh-Hant","繁體中文"]
+  ];
+  var VALID = {};
+  LANGS.forEach(function(x){ VALID[x[0]] = x[1]; });
+  function norm(v){
+    if(!v) return null;
+    if(VALID[v]) return v;
+    var l = v.toLowerCase();
+    for(var k in VALID) if(k.toLowerCase() === l) return k;
+    return null;
+  }
+  function initialLang(){
+    try {
+      var q = new URLSearchParams(window.location.search).get("lang");
+      var n = norm(q); if(n) return n;
+    } catch(e){}
+    try {
+      var s = norm(localStorage.getItem("bw_presskit_lang")); if(s) return s;
+    } catch(e){}
+    return "en";
+  }
+  function apply(lang, pushUrl){
+    if(!VALID[lang]) lang = "en";
+    var src = "presskit/trailers/breaking-wind-trailer-" + lang + ".mp4";
+    var v = document.getElementById("trailer-video");
+    var s = document.getElementById("trailer-source");
+    if(s) s.setAttribute("src", src);
+    if(v){ v.setAttribute("src", src); v.load(); }
+    ["trailer-dl","trailer-dl-fallback"].forEach(function(id){
+      var el = document.getElementById(id); if(el) el.setAttribute("href", src);
+    });
+    var back = document.getElementById("back-presskit");
+    if(back) back.setAttribute("href", "presskit.html?lang=" + encodeURIComponent(lang));
+    var note = document.getElementById("lang-note");
+    if(note) note.textContent = VALID[lang];
+    document.querySelectorAll(".lang-pill").forEach(function(b){
+      var on = b.getAttribute("data-lang") === lang;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    try { localStorage.setItem("bw_presskit_lang", lang); } catch(e){}
+    if(pushUrl){
+      try {
+        var u = new URL(window.location.href);
+        u.searchParams.set("lang", lang);
+        window.history.replaceState({}, "", u.toString());
+      } catch(e){}
+    }
+  }
+  var bar = document.getElementById("lang-bar");
+  bar.innerHTML = LANGS.map(function(x){
+    return '<button type="button" class="lang-pill" data-lang="'+x[0]+'" aria-pressed="false">'+x[1]+'</button>';
+  }).join("");
+  bar.addEventListener("click", function(ev){
+    var b = ev.target.closest(".lang-pill");
+    if(b) apply(b.getAttribute("data-lang"), true);
+  });
+  apply(initialLang(), false);
+})();
+</script>
+</html>

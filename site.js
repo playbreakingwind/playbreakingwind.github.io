@@ -6,7 +6,7 @@ let lang='en',mOn=mem('bwm')!='0',sOn=mem('bws')!='0',up=false;
 const on=()=>up&&(mOn||sOn);
 
 // ---- what there is
-const SIGNS='bowl launch whack golf conga hog dunk siege pools puck brick nap flush behind pinb derby hoops disc curl drop china skee roof gnm goose chick door four front crop hit ice land lawn move omen pins pool8 fish route slope soc splash stack sumo tpark valet versus volley wman wsec yell kick'.split(' '),SOON='big1 derb claw food tug atc pen dart'.split(' ');
+const SIGNS='bowl launch whack golf conga hog dunk siege pools puck brick nap flush behind pinb derby hoops disc curl drop china skee roof gnm goose chick door four front crop hit ice land lawn omen pins pool8 fish soc splash stack sumo tpark valet volley wman wsec yell kick'.split(' '),SOON='big1 derb claw food tug atc pen dart'.split(' ');
 const TOWNS=[['gust','Gustville',4120,12],['frost','Frostbite Falls',2206,3],['wages','Lost Wages',88400,41],['gulch','Dry Gulch',312,1],['wobbly','Wobbly World',19050,6],['yikes','New Yikes',804000,218],['area','Area 51½','???','??'],['atlan','Atlantish',5400,0],['grim','Grim Hollow',666,667],['moon','The Moon',14,2]];
 const SONGS=['Half a Mind','The Way Back','Better Without You','Chevron Constellations','Midnight Arcade','Nothing Good After Midnight','Beautiful After Midnight','Silver in the Sun','Dead to Me','Don’t Need You (Tonight)','Stay Until Morning','Walk Away','Slow Collapse','I Almost Said It','Fuego & Fade','Luces & Sombras','Good For Nothing','No Plans (Sin Planes)','After Midnight','Kiss from the Creature'];
 const SHOTS=['gbowl','gconga','gderby','ghog','gpinb','gsiege','gfront','ggoose'];

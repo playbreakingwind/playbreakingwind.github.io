@@ -1,212 +1,188 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Breaking Wind: Be the tornado. Throw the cow</title>
-<meta name="description" content="You are the tornado. Not a person running from one. The actual one. Coming to the App Store January 17, 2027.">
-<meta name="theme-color" content="#101820">
-<link rel="canonical" href="https://playbreakingwind.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Breaking Wind">
-<meta property="og:title" content="Breaking Wind: Be the tornado. Throw the cow">
-<meta property="og:description" content="You are the tornado. Not a person running from one. The actual one. Coming to the App Store January 17, 2027.">
-<meta property="og:url" content="https://playbreakingwind.github.io/">
-<meta property="og:image" content="https://playbreakingwind.github.io/presskit/breaking-wind-key-art-1600.jpg">
-<link rel="icon" type="image/png" href="presskit/breaking-wind-app-icon.png">
-<link rel="apple-touch-icon" href="presskit/breaking-wind-app-icon.png">
+<title>Play Breaking Wind</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="You are the tornado. A comedy about weather.">
+<link rel="icon" type="image/png" href="a/icon.png"><link rel="apple-touch-icon" href="a/icon.png">
+<meta name="theme-color" content="#0b1322"><meta property="og:title" content="Breaking Wind"><meta property="og:description" content="You are the tornado. A comedy about weather."><meta property="og:type" content="website"><meta property="og:url" content="https://playbreakingwind.com/"><meta property="og:image" content="https://playbreakingwind.com/a/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <style>
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:#101820;color:#eef1ee;font:17px/1.6 -apple-system,BlinkMacSystemFont,system-ui,"Segoe UI","Noto Sans CJK JP","Noto Sans CJK SC","Noto Sans CJK TC","Noto Sans CJK KR",sans-serif;overflow-wrap:break-word}
-a{color:#8fc7ff}
-img{max-width:100%;height:auto}
-.top{background:#0b1117;border-bottom:1px solid #26323d}
-.top-in,.langbar,main,footer{max-width:1040px;margin:auto;padding-left:18px;padding-right:18px}
-.top-in{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:space-between;padding-top:10px;padding-bottom:10px}
-.brand{color:#ffd84a;font-weight:800;letter-spacing:.3px;text-decoration:none;font-size:19px;display:inline-flex;gap:9px;align-items:center}
-.brand img{width:32px;height:32px;border-radius:8px}
-.top nav{display:flex;flex-wrap:wrap;gap:4px 16px}
-.top nav a{color:#d6e2ec;text-decoration:none;font-weight:600;font-size:15px;padding:5px 0;border-bottom:2px solid transparent}
-.top nav a:hover,.top nav a[aria-current=page]{color:#fff;border-bottom-color:#ffd84a}
-.langbar{margin-top:14px}
-.langbar-in{display:flex;flex-wrap:wrap;gap:6px;padding:10px;background:#182430;border:1px solid #2a3640;border-radius:14px}
-.lang-pill{appearance:none;border:1px solid #354756;background:#101820;color:#d6e2ec;font:600 13px/1.2 -apple-system,system-ui,sans-serif;padding:7px 10px;border-radius:999px;cursor:pointer}
-.lang-pill:hover{border-color:#ffd84a}
-.lang-pill.active{background:#ffd84a;border-color:#ffd84a;color:#101820}
-main{margin-top:16px;margin-bottom:30px;display:grid;gap:16px}
-.panel{background:#16212c;border:1px solid #263440;border-radius:20px;padding:22px 24px 28px;min-width:0}
-h1{font-size:38px;line-height:1.15;margin:.2em 0 .1em;color:#eef1ee}
-h2{text-wrap:balance;font-size:25px;line-height:1.25;margin:0 0 12px;color:#ffd84a}
-h3{font-size:17px;margin:24px 0 10px}
-p{margin:.5em 0}
-.kicker{display:inline-block;background:#39331d;color:#ffd84a;border:1px solid #665831;font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-top:6px}
-.hero{display:block;width:100%;height:auto;border-radius:14px;margin:14px 0 12px}
-.tagline{font-size:23px;line-height:1.3;font-weight:750;color:#fff;margin:14px 0 8px}
-.muted,small{color:#b1bec6}
-.cta{display:flex;flex-wrap:wrap;gap:14px 12px;align-items:center;margin:20px 0 16px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:11px 20px;border-radius:12px;background:#263746;color:#fff;font-weight:700;text-decoration:none;text-align:center;border:1px solid #3b4e5e;line-height:1.3}
-.btn:hover{border-color:#ffd84a}
-.btn.primary{background:#ffd84a;border-color:#ffd84a;color:#101820;font-size:20px;padding:15px 28px;border-radius:16px;box-shadow:0 5px 0 #a9871c}
-.btn.primary:hover{background:#ffe47d}
-.note{background:#101820;border-inline-start:4px solid #ffd84a;padding:10px 14px;border-radius:10px;margin:16px 0 0;color:#d6e2ec;font-size:15px}
-video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:14px}
-.links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px}
-.links a{padding:4px 0}
-.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-color:#465968 #101820}
-.shots a{flex:0 0 190px;scroll-snap-align:start}
-.shots img{display:block;width:100%;border-radius:12px;border:1px solid #344553}
-.assets{display:grid;grid-template-columns:1.6fr .7fr .7fr;gap:18px;align-items:end;margin-top:16px}
-figure{margin:0;text-align:center;min-width:0}
-figure img{display:block;width:100%;border-radius:12px;margin:0 auto}
-.icon img{max-width:180px}
-figcaption{margin-top:8px;font-size:14px;line-height:1.35}
-figcaption a{display:inline-block;padding:4px 0}
-.languages{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.languages li{display:flex;align-items:center;gap:8px;background:#101820;border:1px solid #2a3640;border-radius:10px;padding:8px 10px;font-size:14px}
-.languages li.current{border-color:#a9871c}
-.lang-name{flex:1;min-width:0;color:#eef1ee;font-weight:700;text-decoration:none;padding:4px 0}
-.mini{display:inline-block;background:#263746;border-radius:7px;padding:5px 8px;text-decoration:none;white-space:nowrap}
-.mini:hover,.lang-name:hover{color:#ffd84a}
-.banter{padding:14px 16px;background:#101820;border-radius:12px;margin-top:16px}
-.contact{display:inline-block;font-weight:700;overflow-wrap:anywhere;padding:3px 0}
-footer{padding-top:0;padding-bottom:36px;text-align:center;color:#b1bec6;font-size:14px}
-footer nav{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 24px;margin:0 0 8px}
-footer nav a{padding:8px 0;font-size:15px}
-a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(max-width:640px){
- body{font-size:16px}
- .top-in,.langbar,main,footer{padding-left:14px;padding-right:14px}
- .top-in{flex-wrap:wrap;gap:4px 8px}
- .brand{font-size:15px;gap:5px;white-space:nowrap}
- .brand img{width:26px;height:26px}
- .top nav{gap:2px 10px}
- .top nav a{font-size:13px;white-space:nowrap}
- .panel{padding:16px 14px 22px;border-radius:16px}
- h1{font-size:31px}
- h2{font-size:22px}
- .tagline{font-size:21px}
- .cta .btn{width:100%}
- .cta{gap:12px}
- .shots a{flex-basis:62%}
- .assets{grid-template-columns:1fr 1fr;gap:16px 12px}
- .assets figure:first-child{grid-column:1/-1}
- .assets figure:not(:first-child) img{max-width:150px}
- .languages{grid-template-columns:1fr}
-}
-@media(max-width:380px){
- .top nav{gap:2px 12px}
- .top nav a{font-size:14px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@font-face{font-family:Bowlby;src:url(a/Bowlby.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Overpass;src:url(a/Overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--night:#0b1322;--storm:#1b2c47;--red:#c8141c;--deep:#8d0d14;--paper:#f5ecd6;--ink:#1d1410;--sun:#ffc21f;--sky:#8fd0f4;--wood:#1f3a31;--big:Bowlby,Impact,sans-serif;--say:Overpass,system-ui,-apple-system,"Hiragino Sans","PingFang SC","Apple SD Gothic Neo",sans-serif;--pad:max(5vw,18px)}
+:lang(zh-Hant){--big:Big_tc,Bowlby,sans-serif}:lang(zh-Hans){--big:Big_sc,Bowlby,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--night)}
+body{margin:0;color-scheme:dark;background:var(--night);color:var(--paper);font:600 17px/1.5 var(--say);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+img{max-width:100%;height:auto;display:block}button,select{font:inherit;color:inherit}a{color:inherit}
+h2{font:400 clamp(34px,6.2vw,76px)/1.02 var(--big);margin:0;text-wrap:balance}p{margin:0;text-wrap:pretty}
+.say{font-size:clamp(17px,1.7vw,21px);max-width:34em}
+.b{min-height:52px;padding:12px 24px;border:0;border-radius:10px;background:var(--red);color:#fff;font:400 clamp(16px,1.5vw,19px)/1.1 var(--big);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 6px 0 var(--deep);transition:transform .08s,box-shadow .08s}
+.b:active{transform:translateY(5px);box-shadow:0 1px 0 var(--deep)}.b.y{background:var(--sun);color:var(--ink);box-shadow:0 6px 0 #b17e00}.b.w{background:var(--paper);color:var(--ink);box-shadow:0 6px 0 #b6a680}
+:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.l{display:inline-block;white-space:pre}.wd{display:inline-block;white-space:nowrap}
+section{position:relative;overflow:clip;padding:clamp(64px,9vw,132px) var(--pad)}
+.in{max-width:1280px;margin:0 auto;position:relative}
+.prop{position:absolute;pointer-events:none;filter:drop-shadow(0 14px 10px #0006)}
+html.still{scroll-behavior:auto}html.still *,html.still *::before,html.still *::after{animation:none!important;transition:none!important}html.still #sky{display:none}
+.sws{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.sws button{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 16px;border-radius:9px;border:2px solid #f5ecd655;background:none;color:inherit;font-family:inherit;font-weight:800;font-size:16px;cursor:pointer}.sws i{width:44px;height:24px;border-radius:12px;background:#f5ecd633;position:relative;transition:background .2s}.sws i::after{content:'';position:absolute;width:18px;height:18px;border-radius:50%;background:var(--cream,#f5ecd6);top:3px;left:3px;transition:transform .2s}.sws [aria-pressed=true] i{background:#2f9e57}.sws [aria-pressed=true] i::after{transform:translateX(20px)}
+@font-face{font-family:Big_ja;src:url(a/big_ja.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Big_ko;src:url(a/big_ko.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Big_sc;src:url(a/big_sc.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Big_tc;src:url(a/big_tc.woff2) format("woff2");font-display:swap}
+html[lang="ja"]{--big:Bowlby,Big_ja,Impact,sans-serif}
+html[lang="ko"]{--big:Bowlby,Big_ko,Impact,sans-serif}
+html[lang="zh-Hans"]{--big:Bowlby,Big_sc,Impact,sans-serif}
+html[lang="zh-Hant"]{--big:Bowlby,Big_tc,Impact,sans-serif}
+.release-date{margin:0;color:var(--sun);font-weight:800;font-size:clamp(15px,1.5vw,19px);letter-spacing:.02em;text-shadow:0 1px 4px #000}
 </style>
 </head>
 <body>
-<header class="top"><div class="top-in">
-<a class="brand" href="index.html" data-lang-link><img src="presskit/breaking-wind-app-icon.png" alt="" width="32" height="32">Breaking Wind</a>
-<nav aria-label="Breaking Wind">
-<a href="index.html" data-lang-link aria-current="page" data-i18n="home">Home</a>
-<a href="presskit.html" data-lang-link data-i18n="kicker">Press kit</a>
-<a href="trailer.html" data-lang-link data-i18n="trailer">Trailer</a>
-</nav>
-</div></header>
-<div class="langbar"><div id="lang-bar" class="langbar-in" role="group" aria-label="Language selector"></div></div>
 
-<main>
-<section class="panel">
-<span class="kicker" data-i18n="release">Coming to the App Store January 17, 2027</span>
-<h1>Breaking Wind</h1>
-<a href="presskit/breaking-wind-key-art.png"><img class="hero" src="presskit/breaking-wind-key-art-1600.jpg" data-alt="assetKeyArt" alt="Key art, full size (1920 x 1080 PNG)" width="1600" height="900" fetchpriority="high"></a>
-<p class="tagline" data-i18n="pitch">You are the tornado. Not a person running from one. The actual one.</p>
-<p class="muted" data-i18n="platforms">iPhone, iPad and iPhone Duo</p>
-<div class="cta">
-<a class="btn primary" href="presskit.html" data-lang-link data-i18n="kicker">Press kit</a>
-<a class="btn" href="trailer.html" data-lang-link data-i18n="watch">Watch the trailer</a>
-<a class="btn" href="presskit/zips/breaking-wind-press-kit-en.zip" data-asset="zip" download data-i18n="btnZip">Download the press kit (ZIP, 5 MB)</a>
-</div>
-<p class="note" data-i18n="price">Free to start with five games. One purchase, The Full Game ($7.99), opens everything. No ads, no subscription, no account.</p>
-</section>
+<style>
+nav{position:fixed;inset:0 0 auto 0;z-index:80;display:flex;align-items:center;gap:clamp(10px,2vw,26px);padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));transition:background .25s}
+nav.on{background:#0b1322f2}
+nav .six{display:flex;align-items:center;gap:9px;text-decoration:none;font:400 15px/1 var(--big)}
+nav .six i{display:grid;place-items:center;width:40px;height:40px;border-radius:9px;background:var(--red);color:#fff;font:400 25px/1 var(--big);font-style:normal}
+nav .live{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:800}nav .live::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff3b3b;animation:bl 1.6s infinite}@keyframes bl{50%{opacity:.25}}
+nav ul{display:flex;gap:clamp(12px,2vw,26px);list-style:none;margin:0 auto 0 0;padding:0}nav li a{text-decoration:none;font-weight:800;padding:12px 0;display:block}nav li a:hover{color:var(--sun)}
+nav select,nav .snd{height:44px;border-radius:9px;border:2px solid #f5ecd655;background:#0b1322b0;padding:0 10px;cursor:pointer;font-weight:800;font-size:16px}nav select option{color:#111;background:#fff}
+nav .snd{width:48px;display:grid;place-items:center;padding:0}nav .snd svg{width:24px;height:24px}
+@media(max-width:820px){nav ul{display:none}nav .six{margin-right:auto}}@media(max-width:480px){nav .six b,nav .live{display:none}}
+#top{min-height:100svh;padding:0;display:flex;align-items:flex-end;background:#0b1322 center/cover no-repeat}
+#top video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#top::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(#0b132200,#0b1322d0 62%,#0b1322)}
+#top .in{z-index:2;width:100%;max-width:1480px;padding:0 var(--pad) 96px;display:grid;gap:18px;justify-items:start}
+h1{margin:0;font:400 clamp(44px,8.6vw,118px)/.94 var(--big);color:var(--paper);text-shadow:0 3px 0 #b6a680,0 6px 0 #6b5836,0 16px 30px #000c;max-width:9.5em;text-wrap:balance}
+#top .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.crawl{position:absolute;z-index:3;inset:auto 0 0 0;display:flex;background:var(--red);color:#fff;font-weight:800;height:48px;align-items:center;overflow:hidden}
+.crawl b{flex:none;background:var(--paper);color:var(--ink);height:100%;display:flex;align-items:center;padding:0 18px;font:400 17px/1 var(--big);z-index:1}
+.crawl div{display:flex;flex:none;white-space:nowrap;animation:cr 46s linear infinite}.crawl span{flex:none;padding:0 34px;position:relative}.crawl span::after{content:"";position:absolute;right:-5px;top:50%;width:9px;height:9px;margin-top:-5px;background:var(--sun);transform:rotate(45deg)}@keyframes cr{to{transform:translateX(-50%)}}
+@media(min-width:900px) and (min-aspect-ratio:1/1){#top .in{padding-bottom:104px}h1{max-width:6.4em;font-size:clamp(56px,7.2vw,118px)}#top .say{max-width:25em}}
+@media(max-width:620px){#top video{top:-15%}#top{background-position:50% 0}#top .in{padding-bottom:78px}#top .b{width:100%}}
+</style>
+<nav id="nav"><a class="six" href="#top"><i>6</i><b>Breaking Wind</b></a><span class="live" data-t="live"></span>
+<ul><li><a href="#games" data-t="nav_g"></a></li><li><a href="#towns" data-t="nav_t"></a></li><li><a href="#stickers" data-t="nav_s"></a></li><li><a href="#music" data-t="nav_m"></a></li></ul>
+<select id="lang" aria-label="Language"></select>
+<button class="snd" id="mot" type="button"></button><button class="snd" id="snd" type="button" aria-pressed="false"></button></nav>
 
-<section class="panel" id="trailer">
-<h2 data-i18n="hTrailer">Trailer</h2>
-<video id="trailer-video" controls playsinline preload="metadata" poster="trailer-home-poster.jpg" width="1280" height="720">
-<source id="trailer-source" src="presskit/trailers/breaking-wind-trailer-en.mp4" type="video/mp4">
-</video>
-<p class="muted" id="fallback" hidden><span data-i18n="trailerFallback">Your browser cannot play this video.</span></p>
-<div class="links">
-<a href="trailer.html" data-lang-link data-i18n="trailerPageLink">Trailer page</a>
-<a href="presskit/trailers/breaking-wind-trailer-en.mp4" data-asset="trailer" download data-i18n="btnTrailer">Download the trailer (MP4, 9 MB)</a>
-</div>
-</section>
+<section id="top"><video id="film" muted loop playsinline autoplay aria-hidden="true"></video>
+<div class="in"><p class="release-date" id="release-date">Coming to the App Store January 17, 2027</p><h1 data-t="h1" data-letters></h1><p class="say" data-t="hp"></p>
+<div class="row"><a class="b" href="#price" data-t="cta"></a><a class="b w" href="#trailer" data-t="watch"></a></div></div>
+<div class="crawl" aria-hidden="true"><b data-t="brk"></b><div id="crawl"></div></div></section>
 
-<section class="panel" id="screenshots">
-<h2 data-i18n="hDesc">Description</h2>
-<p data-i18n="about">Swipe to spin through town and pick up everything that is not bolted down. Then pick up the bolts. Start with garden gnomes. Finish with the town.</p>
-<p data-i18n="about2">Breaking Wind has ten towns to rearrange, from farm country and ski country to the desert, the seaside, a haunted one, a very bright one, and one on the moon. Then there are fifty ridiculous mini games, like bowling with gnomes, mini golf, pinball, and cow launching, for distance and for style.</p>
-<p class="banter" id="banter">GAIL: Is the cow all right?<br>BUCK: She is fine. She is always fine. She asked to go again.</p>
-<h3 data-i18n="hShots">Screenshots</h3>
-<p class="muted" data-i18n="shotsIntro">The ten App Store screenshots in English, in store order. Tap any image for the full size file (1320 x 2868).</p>
-<div class="shots">
-<a href="presskit/screenshots/en/01-you-are-the-tornado.jpg" data-shot="0"><img src="presskit/thumbs/en/01-you-are-the-tornado.jpg" alt="Screenshot 01: You are the tornado" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/02-fifty-games.jpg" data-shot="1"><img src="presskit/thumbs/en/02-fifty-games.jpg" alt="Screenshot 02: Fifty ridiculous games" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/03-launch-the-cow.jpg" data-shot="2"><img src="presskit/thumbs/en/03-launch-the-cow.jpg" alt="Screenshot 03: Launch the cow" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/04-ten-towns.jpg" data-shot="3"><img src="presskit/thumbs/en/04-ten-towns.jpg" alt="Screenshot 04: Flatten ten towns" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/05-everything-is-a-sport.jpg" data-shot="4"><img src="presskit/thumbs/en/05-everything-is-a-sport.jpg" alt="Screenshot 05: Everything is a sport" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/06-snow-days.jpg" data-shot="5"><img src="presskit/thumbs/en/06-snow-days.jpg" alt="Screenshot 06: Snow days included" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/07-big-kevin.jpg" data-shot="6"><img src="presskit/thumbs/en/07-big-kevin.jpg" alt="Screenshot 07: Beat Big Kevin" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/08-gnomes-fight-back.jpg" data-shot="7"><img src="presskit/thumbs/en/08-gnomes-fight-back.jpg" alt="Screenshot 08: Gnomes fight back" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/09-pinball.jpg" data-shot="8"><img src="presskit/thumbs/en/09-pinball.jpg" alt="Screenshot 09: Pinball with weather" loading="lazy" width="440" height="956"></a>
-<a href="presskit/screenshots/en/10-no-ads-offline.jpg" data-shot="9"><img src="presskit/thumbs/en/10-no-ads-offline.jpg" alt="Screenshot 10: No ads. Plays offline" loading="lazy" width="440" height="956"></a>
-</div>
-</section>
+<style>
+#desk{background:var(--red);padding-bottom:0}#desk h2{text-shadow:0 5px 0 var(--deep)}
+#desk .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+#desk .t{display:grid;gap:22px;padding-bottom:clamp(40px,7vw,110px)}#desk .row{display:flex;flex-wrap:wrap;gap:16px}#desk .b{box-shadow:0 6px 0 #0005}
+.two{display:flex;align-items:flex-end;justify-content:center;margin:0 -4vw;position:relative}.two button{all:unset;cursor:pointer;flex:1 1 0;min-width:0;transform-origin:50% 100%}.two button:focus-visible{outline:4px solid var(--sun)}
+.two img{width:100%;filter:drop-shadow(0 20px 18px #0007)}.two .k{margin-left:-9%}.two button:hover img{transform:translateY(-1.5%)}.two img{transition:transform .2s}
+.talk img{animation:tk .22s infinite alternate}@keyframes tk{to{transform:translateY(-2.4%) rotate(-1deg)}}
+@media(max-width:820px){#desk .in{grid-template-columns:minmax(0,1fr);gap:0}#desk .t{padding-bottom:26px}.two{margin:0 -2vw}}
+</style>
+<section id="desk"><div class="in"><div class="t"><h2 data-t="d_h" data-letters></h2><p class="say" data-t="d_p"></p><div class="row"><button class="b w" id="askg" type="button" data-t="askg"></button><button class="b y" id="askb" type="button" data-t="askb"></button></div></div>
+<div class="two"><button type="button" id="gail" aria-label="Gail Winds"><img src="a/gail.webp" alt="Gail Winds, in a red jacket, unbothered" width="885" height="1100"></button><button type="button" class="k" id="buck" aria-label="Buck Wilder"><img src="a/buck.webp" alt="Buck Wilder, in a yellow raincoat, very bothered" width="880" height="1100"></button></div></div></section>
 
-<section class="panel" id="downloads">
-<h2 data-i18n="hDownload">Download everything</h2>
-<div class="cta">
-<a class="btn primary" href="presskit.html" data-lang-link data-i18n="kicker">Press kit</a>
-<a class="btn" href="presskit/zips/breaking-wind-press-kit-en.zip" data-asset="zip" download data-i18n="btnZip">Download the press kit (ZIP, 5 MB)</a>
-</div>
-<p class="muted"><small data-i18n="downloadDesc">The ZIP holds the logo, key art, app icon, all ten English screenshots and the localized fact sheet.</small></p>
-<h3 data-i18n="hAssets">Logo, key art and icon</h3>
-<div class="assets">
-<figure><a href="presskit/breaking-wind-key-art.png"><img src="presskit/breaking-wind-key-art-1600.jpg" data-alt="assetKeyArt" alt="Key art, full size (1920 x 1080 PNG)" loading="lazy" width="1600" height="900"></a><figcaption><a href="presskit/breaking-wind-key-art.png" data-i18n="assetKeyArt">Key art, full size (1920 x 1080 PNG)</a></figcaption></figure>
-<figure><a href="presskit/breaking-wind-logo.png"><img src="presskit/breaking-wind-logo.png" data-alt="assetLogo" alt="Logo (PNG)" loading="lazy" width="600" height="320"></a><figcaption><a href="presskit/breaking-wind-logo.png" data-i18n="assetLogo">Logo (PNG)</a></figcaption></figure>
-<figure class="icon"><a href="presskit/breaking-wind-app-icon.png"><img src="presskit/breaking-wind-app-icon.png" data-alt="assetIcon" alt="App icon (1024 PNG)" loading="lazy" width="1024" height="1024"></a><figcaption><a href="presskit/breaking-wind-app-icon.png" data-i18n="assetIcon">App icon (1024 PNG)</a></figcaption></figure>
-</div>
-</section>
+<style>
+#games{background:#1f3a31 url(a/wall.webp) center/640px;box-shadow:inset 0 40px 60px -30px #000c}
+#games .hd{display:grid;gap:16px;margin-bottom:clamp(30px,5vw,64px)}#games h2{text-shadow:0 5px 0 #0007}
+.signs{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,2.2vw,34px) clamp(10px,2vw,30px);align-items:center}
+.sg{all:unset;cursor:pointer;width:clamp(104px,11.6vw,172px);position:relative;transform-origin:50% -6px;transform:rotate(var(--r));filter:drop-shadow(0 12px 9px #000a);transition:filter .2s}
+.sg img{width:100%;height:auto}.sg:hover{filter:drop-shadow(0 12px 9px #000a) brightness(1.18)}.sg:focus-visible{outline:4px solid var(--sun)}
+.nx{margin-top:clamp(56px,8vw,110px)}.sg .soon{display:block;width:max-content;max-width:100%;box-sizing:border-box;margin:8px auto 0;padding:7px 11px 6px;background:var(--sun);color:var(--ink);font:800 14px/1.1 var(--say);text-align:center;border-radius:4px;transform:rotate(-2deg);text-shadow:none}
+.sg.sw{animation:sw 1.1s cubic-bezier(.3,0,.4,1)}@keyframes sw{20%{transform:rotate(calc(var(--r) + 13deg))}42%{transform:rotate(calc(var(--r) - 10deg))}64%{transform:rotate(calc(var(--r) + 6deg))}84%{transform:rotate(calc(var(--r) - 3deg))}}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;margin:clamp(40px,6vw,84px) calc(var(--pad)*-1) 0;padding:6px var(--pad) 22px;scrollbar-width:none}.shots img{flex:none;width:clamp(170px,19vw,250px);border-radius:22px;border:6px solid #0c1210;scroll-snap-align:center;box-shadow:0 14px 24px #0009}
+@media(max-width:620px){.sg{width:calc(33.3% - 10px)}}
+</style>
+<section id="games"><div class="in"><div class="hd"><h2 data-t="g_h" data-letters></h2><p class="say" data-t="g_p"></p></div><div class="signs" id="signs"></div></div><div class="shots" id="shots"></div><div class="in nx"><div class="hd"><h2 data-t="n_h" data-letters></h2><p class="say" data-t="n_p"></p></div><div class="signs" id="soon"></div></div></section>
 
-<section class="panel" id="languages">
-<h2 data-i18n="allLang">Trailers and press kits in every language</h2>
-<ul class="languages">
-<li data-row="en"><a class="lang-name" href="trailer.html?lang=en" lang="en">English</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-en.mp4" download lang="en">Trailer MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-en.zip" download>ZIP</a></li>
-<li data-row="fr"><a class="lang-name" href="trailer.html?lang=fr" lang="fr">Français</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-fr.mp4" download lang="fr">Bande-annonce MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-fr.zip" download>ZIP</a></li>
-<li data-row="de"><a class="lang-name" href="trailer.html?lang=de" lang="de">Deutsch</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-de.mp4" download lang="de">Trailer MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-de.zip" download>ZIP</a></li>
-<li data-row="it"><a class="lang-name" href="trailer.html?lang=it" lang="it">Italiano</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-it.mp4" download lang="it">Trailer MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-it.zip" download>ZIP</a></li>
-<li data-row="es-MX"><a class="lang-name" href="trailer.html?lang=es-MX" lang="es-MX">Español (MX)</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-es-MX.mp4" download lang="es-MX">Tráiler MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-es-MX.zip" download>ZIP</a></li>
-<li data-row="pt-BR"><a class="lang-name" href="trailer.html?lang=pt-BR" lang="pt-BR">Português (BR)</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-pt-BR.mp4" download lang="pt-BR">Trailer MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-pt-BR.zip" download>ZIP</a></li>
-<li data-row="ja"><a class="lang-name" href="trailer.html?lang=ja" lang="ja">日本語</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-ja.mp4" download lang="ja">トレーラー MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-ja.zip" download>ZIP</a></li>
-<li data-row="ko"><a class="lang-name" href="trailer.html?lang=ko" lang="ko">한국어</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-ko.mp4" download lang="ko">트레일러 MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-ko.zip" download>ZIP</a></li>
-<li data-row="zh-Hans"><a class="lang-name" href="trailer.html?lang=zh-Hans" lang="zh-Hans">简体中文</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-zh-Hans.mp4" download lang="zh-Hans">预告片 MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-zh-Hans.zip" download>ZIP</a></li>
-<li data-row="zh-Hant"><a class="lang-name" href="trailer.html?lang=zh-Hant" lang="zh-Hant">繁體中文</a><a class="mini" href="presskit/trailers/breaking-wind-trailer-zh-Hant.mp4" download lang="zh-Hant">預告片 MP4</a><a class="mini" href="presskit/zips/breaking-wind-press-kit-zh-Hant.zip" download>ZIP</a></li>
-</ul>
-</section>
+<style>
+#towns{background:#0b1322;padding-left:0;padding-right:0}#towns .in{padding:0 var(--pad);display:grid;gap:16px;margin-bottom:34px}
+.ts{display:flex;gap:clamp(12px,1.4vw,22px);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--pad) 26px;scrollbar-width:thin;scrollbar-color:#f5ecd655 transparent}
+.tn{flex:none;width:clamp(228px,24vw,330px);aspect-ratio:9/16;position:relative;border-radius:14px;overflow:hidden;scroll-snap-align:center;background:#16233b center/cover}
+.tn video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tn div{position:absolute;inset:auto 0 0 0;padding:70px 18px 18px;background:linear-gradient(#0000,#000d 70%)}.tn b{font:400 clamp(23px,2.3vw,31px)/1.05 var(--big);display:block}.tn s{opacity:.75}.tn span{font-weight:800;color:var(--sun)}
+</style>
+<section id="towns"><div class="in"><h2 data-t="t_h" data-letters></h2><p class="say" data-t="t_p"></p></div><div class="ts" id="ts" tabindex="0"></div></section>
 
-<section class="panel" id="support">
-<h2 data-i18n="supportName">Support</h2>
-<p data-i18n="support">Something broken? Write to us. A person reads it.</p>
-<p><a class="contact" href="mailto:playbreakingwind@proton.me">playbreakingwind@proton.me</a></p>
-<div class="cta"><a class="btn" href="support.html" data-lang-link data-i18n="faq">Restore Purchase, refunds and other answers in the Support FAQ</a></div>
-</section>
-</main>
+<style>
+#stickers{background:var(--sun);color:var(--ink)}#stickers .hd{display:grid;gap:16px;margin-bottom:clamp(26px,4vw,52px)}
+.sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(clamp(86px,10.6vw,146px),1fr));gap:clamp(4px,1vw,14px)}
+.st{aspect-ratio:1;background:url(a/stickers.webp) 0 0/800% 800%;background-position:calc(var(--c)*100%/7) calc(var(--w)*100%/7);touch-action:none;cursor:grab;filter:drop-shadow(0 3px 3px #7a550066);transform:rotate(var(--r));transition:transform .15s,filter .15s;user-select:none;-webkit-user-select:none}
+.st:hover{transform:rotate(0) scale(1.1)}.st.up{cursor:grabbing;transition:none;filter:drop-shadow(0 22px 16px #0006)}
+.hole{aspect-ratio:1;position:relative}.hole::before{content:"";position:absolute;inset:16%;border-radius:50%;background:#e0a200}
+@media(max-width:620px){.sheet{grid-template-columns:repeat(4,1fr)}.st:nth-child(n+41),.hole:nth-child(n+41){display:none}}
+</style>
+<section id="stickers"><div class="in"><div class="hd"><h2 data-t="s_h" data-letters></h2><p class="say" data-t="s_p"></p></div><div class="sheet" id="sheet"></div></div></section>
 
-<footer>
-<nav aria-label="Breaking Wind">
-<a href="privacy.html" data-lang-link data-i18n="privacy">Privacy</a>
-<a href="terms.html" data-lang-link data-i18n="terms">Terms</a>
-<a href="support.html" data-lang-link data-i18n="supportName">Support</a>
-</nav>
-<p>Breaking Wind</p>
-</footer>
-<script src="home-i18n.js"></script>
+<style>
+#music{background:#5b1638}#music::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 24% 40%,#b0315e,#5b163800)}
+#music .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.pl{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;justify-items:center;text-align:center}.disc{all:unset;cursor:pointer;position:relative;width:min(78vw,430px);max-width:100%;aspect-ratio:1;border-radius:50%}.disc:focus-visible{outline:5px solid var(--sun)}
+.disc .rec{position:absolute;inset:0;background:url(a/rec.webp) center/cover;border-radius:50%;box-shadow:0 30px 50px #0009}.disc i{position:absolute;inset:31%;border-radius:50%;background:center/cover;box-shadow:0 0 0 5px #0006}.disc i::after{content:"";position:absolute;inset:45%;border-radius:50%;background:#5b1638}
+.disc.go .rec{animation:sp 1.8s linear infinite}@keyframes sp{to{transform:rotate(1turn)}}
+#song{font:400 clamp(22px,2.6vw,34px)/1.1 var(--big);min-height:1.1em}
+.cov{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(6px,.9vw,12px);margin-top:26px}.cov button{all:unset;cursor:pointer;aspect-ratio:1;border-radius:8px;background:center/cover;transition:transform .12s}.cov button:hover{transform:scale(1.07) rotate(-2deg)}.cov button.on{box-shadow:0 0 0 4px var(--sun)}.cov button:focus-visible{outline:4px solid var(--sun)}
+.floor{display:flex;justify-content:center;align-items:flex-end;gap:clamp(2px,2vw,34px);margin:clamp(34px,5vw,70px) auto 0;height:clamp(110px,15vw,210px)}.floor img{height:100%;width:auto;object-fit:contain;transform-origin:50% 100%;filter:drop-shadow(0 12px 10px #0008)}
+@media(max-width:820px){#music .in{grid-template-columns:minmax(0,1fr)}.cov{grid-template-columns:repeat(5,1fr)}.floor img:nth-child(n+6){display:none}}
+</style>
+<section id="music"><div class="in"><div class="pl"><button class="disc" id="disc" type="button"><span class="rec"></span><i id="lab"></i></button><div id="song"></div><button class="b y" id="hit" type="button" data-t="m_hit"></button></div>
+<div><h2 data-t="m_h" data-letters></h2><p class="say" data-t="m_p" style="margin-top:16px"></p><div class="cov" id="cov"></div></div></div><div class="floor" id="floor"></div></section>
+
+<style>
+#trailer{background:var(--sky);color:var(--ink)}#trailer .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,auto);gap:clamp(28px,6vw,110px);align-items:center}#trailer .t{display:grid;gap:18px}
+.ph{width:min(70vw,296px);margin:0 auto;border-radius:46px;background:#10131a;padding:12px;box-shadow:0 34px 50px #1b2c4788;transform:rotate(3deg)}.ph video{width:100%;aspect-ratio:540/1170;border-radius:36px;display:block;object-fit:cover;background:#000}
+@media(max-width:820px){#trailer .in{grid-template-columns:minmax(0,1fr)}}
+#price{background:#24406b}#price .in{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:clamp(28px,7vw,120px);align-items:center}#price .t{display:grid;gap:20px;justify-items:start}
+.rc{width:min(86vw,390px);margin:0 auto;background:#fffdf5;color:#26221c;padding:30px 26px 44px;transform:rotate(-2.4deg);font:600 16px/1.35 ui-monospace,Menlo,Consolas,monospace;filter:drop-shadow(0 26px 20px #0007);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),96% 100%,92% calc(100% - 12px),88% 100%,84% calc(100% - 12px),80% 100%,76% calc(100% - 12px),72% 100%,68% calc(100% - 12px),64% 100%,60% calc(100% - 12px),56% 100%,52% calc(100% - 12px),48% 100%,44% calc(100% - 12px),40% 100%,36% calc(100% - 12px),32% 100%,28% calc(100% - 12px),24% 100%,20% calc(100% - 12px),16% 100%,12% calc(100% - 12px),8% 100%,4% calc(100% - 12px),0 100%)}
+.rc h3{font:400 25px/1 var(--big);text-align:center;margin:0 0 4px}.rc small{display:block;text-align:center;font-size:14px;margin-bottom:18px}.rc dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px 14px}.rc dd{margin:0;text-align:right;white-space:nowrap}.rc hr{border:0;border-top:2px dashed #26221c66;margin:16px 0}.rc .tot{font-size:21px;font-weight:800}
+@media(max-width:820px){#price .in{grid-template-columns:minmax(0,1fr)}}
+footer{background:#0b1322;padding:clamp(60px,8vw,110px) var(--pad) calc(150px + env(safe-area-inset-bottom,0px));text-align:center;display:grid;gap:18px;justify-items:center;position:relative;overflow:clip}
+footer output{font:400 clamp(46px,10vw,124px)/1 var(--big);color:var(--sun);font-variant-numeric:tabular-nums}footer h2{font-size:clamp(24px,3vw,38px)}footer .ln{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;margin-top:26px}footer .ln a{padding:10px 0}footer img{width:min(64vw,330px);margin-top:30px}
+</style>
+<section id="trailer"><div class="in"><div class="t"><h2 data-t="r_h" data-letters></h2><p class="say" data-t="r_p"></p><figure class="tvw"><video id="tv2" controls playsinline preload="none" poster="a/tr.webp"></video><figcaption data-t="tv_a"></figcaption></figure></div><figure><div class="ph"><video id="tv" controls playsinline preload="none" poster="a/trailer.webp" src="a/trailer.mp4"></video></div><figcaption data-t="tv_b"></figcaption></figure></div></section>
+<section id="price"><div class="in"><div class="rc"><h3 data-t="c_h"></h3><small data-t="c_s"></small><dl id="bill"></dl><hr><dl class="tot" id="tot"></dl></div><div class="t"><h2 data-t="p_h" data-letters></h2><p class="say" data-t="p_p"></p><span class="b" data-t="cta"></span></div></div></section>
+<footer><h2 data-t="f_h"></h2><output id="dmg">$0</output><button class="b w" id="fix" type="button" data-t="f_b"></button><p id="ty" class="say" role="status"></p><button id="logo" type="button" aria-label="Breaking Wind"><img src="a/logo.webp" alt="" width="700" height="530"></button><div class="sws"><button type="button" id="w_m"><span data-t="w_m"></span><i></i></button><button type="button" id="w_s"><span data-t="w_s"></span><i></i></button><button type="button" id="w_a"><span data-t="w_a"></span><i></i></button></div><div class="ln"><a id="press-link" href="presskit.html">Press kit</a><a id="trailer-link" href="trailer.html">Trailer</a><a href="privacy.html" data-t="f_1"></a><a href="terms.html" data-t="f_2"></a><a href="support.html" data-t="f_3"></a></div><p data-t="f_c"></p><p>© 2026 Breaking Wind. All rights reserved.</p><p style="font-size:12px;opacity:.6;max-width:44em">Duck, pig and sheep: “Oculus Audio Pack 01” by Oculus VR, LLC, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, trimmed.</p></footer>
+
+<style>
+#sky{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;contain:strict}#sky canvas{position:absolute;left:0;top:0;z-index:5;will-change:transform}#sky .fl{position:absolute;left:0;top:0;will-change:transform;margin:0!important}
+.gone{visibility:hidden!important}.bk{animation:bk .55s cubic-bezier(.3,1.5,.5,1)}@keyframes bk{0%{translate:0 -70vh;rotate:200deg}70%{translate:0 0;rotate:-8deg}}
+#cap{position:fixed;z-index:70;left:0;bottom:0;max-width:min(640px,94vw);padding-bottom:env(safe-area-inset-bottom,0px);transform:translateX(-105%);transition:transform .28s cubic-bezier(.2,.9,.3,1);pointer-events:none}#cap.on{transform:none}
+#cap b{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:15px;padding:6px 26px 5px 18px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}#cap p{background:var(--paper);color:var(--ink);font-weight:800;font-size:clamp(17px,1.7vw,21px);line-height:1.3;padding:12px 40px 14px 18px;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%);margin-bottom:22px}
+.free{position:absolute;z-index:40;margin:0;width:var(--z)!important}
+@media(hover:none){footer{padding-bottom:calc(360px + env(safe-area-inset-bottom,0px))}}
+#logo{all:unset;cursor:pointer;position:relative;display:block;width:min(74vw,540px);aspect-ratio:1100/833;margin:clamp(30px,6vw,70px) 0 clamp(34px,7vw,90px)}#logo:focus-visible{outline:4px solid var(--sun);outline-offset:12px}#logo img{width:100%;height:100%;margin:0;max-width:none}
+.sgn{position:absolute;left:-14%;top:-14%;width:128%;height:142%;pointer-events:none;opacity:0;transition:opacity .5s}#logo.gl .sgn{opacity:1}#logo.gl img{opacity:0;transition:opacity .5s}.sgl,.spo{display:none}html.still .sgn{display:none}html.still #logo.gl img{opacity:1}
+#trailer figure{margin:0}#trailer figcaption{font:400 20px/1.2 var(--big);text-align:center;margin-top:26px}.tvw{margin-top:14px!important}.tvw video{display:block;width:100%;aspect-ratio:16/9;background:#000;border:clamp(8px,1.1vw,14px) solid #10131a;border-radius:clamp(16px,2vw,26px);box-shadow:0 30px 46px #1b2c4777;transform:rotate(-1.2deg)}.tvw figcaption{margin-top:18px!important}@media(max-width:820px){#trailer .in{gap:54px}}
+</style>
+<div id="sky" aria-hidden="true"><canvas id="tor"></canvas></div>
+<div id="cap" role="status" lang="en"><b></b><p></p></div>
+<script src="i18n.js"></script>
+<script src="data.js"></script>
+<script src="site.js"></script>
+<script>
+(function(){
+ const d={"en": {"press": "Press kit", "trailer": "Trailer", "release": "Coming to the App Store January 17, 2027", "pressLang": "en"}, "fr": {"press": "Dossier de presse", "trailer": "Bande-annonce", "release": "Bientôt sur l'App Store, le 17 janvier 2027", "pressLang": "fr"}, "de": {"press": "Pressekit", "trailer": "Trailer", "release": "Ab 17. Januar 2027 im App Store", "pressLang": "de"}, "it": {"press": "Cartella stampa", "trailer": "Trailer", "release": "In arrivo sull'App Store il 17 gennaio 2027", "pressLang": "it"}, "es": {"press": "Kit de prensa", "trailer": "Tráiler", "release": "Llega al App Store el 17 de enero de 2027", "pressLang": "es-MX"}, "pt-BR": {"press": "Kit de imprensa", "trailer": "Trailer", "release": "Chega à App Store em 17 de janeiro de 2027", "pressLang": "pt-BR"}, "ja": {"press": "プレスキット", "trailer": "トレーラー", "release": "2027年1月17日 App Store 登場", "pressLang": "ja"}, "ko": {"press": "프레스 킷", "trailer": "트레일러", "release": "2027년 1월 17일 App Store 출시", "pressLang": "ko"}, "zh-Hans": {"press": "媒体资料包", "trailer": "预告片", "release": "2027年1月17日登陆 App Store", "pressLang": "zh-Hans"}, "zh-Hant": {"press": "媒體資料包", "trailer": "預告片", "release": "2027年1月17日登陸 App Store", "pressLang": "zh-Hant"}};
+ function sync(){
+   const l=document.documentElement.lang;
+   const v=d[l]||d.en;
+   document.getElementById('release-date').textContent=v.release;
+   const p=document.getElementById('press-link'),t=document.getElementById('trailer-link');
+   p.textContent=v.press;t.textContent=v.trailer;
+   p.href='presskit.html?lang='+encodeURIComponent(v.pressLang);
+   t.href='trailer.html?lang='+encodeURIComponent(v.pressLang);
+ }
+ try{
+   const q=new URLSearchParams(location.search).get('lang');
+   if(q){
+     const l=q.toLowerCase()==='es-mx'||q.toLowerCase()==='es'?'es':q;
+     if(d[l]){const sel=document.getElementById('lang');sel.value=l;sel.dispatchEvent(new Event('change',{bubbles:true}));}
+   }
+ }catch(e){}
+ new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ document.getElementById('lang').addEventListener('change',sync);
+ sync();
+})();
+</script>
 </body>
 </html>

@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>Play Breaking Wind</title>
-<meta name="claude:search" content="Mock-up of the official website for Breaking Wind, a comedy tornado game for iPhone. A live tornado follows the visitor and steals letters, stickers, signs and cows off the page while Channel 6 News comments. Has a wall of game signs, ten towns, throwable stickers, a jukebox with original songs, a trailer and a price receipt, in ten languages.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="You are the tornado. A comedy about weather.">
 <link rel="icon" type="image/png" href="a/icon.png"><link rel="apple-touch-icon" href="a/icon.png">
@@ -18,6 +17,7 @@ body{margin:0;color-scheme:dark;background:var(--night);color:var(--paper);font:
 img{max-width:100%;height:auto;display:block}button,select{font:inherit;color:inherit}a{color:inherit}
 h2{font:400 clamp(34px,6.2vw,76px)/1.02 var(--big);margin:0;text-wrap:balance}p{margin:0;text-wrap:pretty}
 .say{font-size:clamp(17px,1.7vw,21px);max-width:34em}
+.release-date{margin:0;color:var(--sun);font-weight:800;font-size:clamp(15px,1.5vw,19px);letter-spacing:.02em;text-shadow:0 1px 4px #000}
 .b{min-height:52px;padding:12px 24px;border:0;border-radius:10px;background:var(--red);color:#fff;font:400 clamp(16px,1.5vw,19px)/1.1 var(--big);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;box-shadow:0 6px 0 var(--deep);transition:transform .08s,box-shadow .08s}
 .b:active{transform:translateY(5px);box-shadow:0 1px 0 var(--deep)}.b.y{background:var(--sun);color:var(--ink);box-shadow:0 6px 0 #b17e00}.b.w{background:var(--paper);color:var(--ink);box-shadow:0 6px 0 #b6a680}
 :focus-visible{outline:4px solid var(--sun);outline-offset:3px}
@@ -67,7 +67,7 @@ h1{margin:0;font:400 clamp(44px,8.6vw,118px)/.94 var(--big);color:var(--paper);t
 <button class="snd" id="mot" type="button"></button><button class="snd" id="snd" type="button" aria-pressed="false"></button></nav>
 
 <section id="top"><video id="film" muted loop playsinline autoplay aria-hidden="true"></video>
-<div class="in"><h1 data-t="h1" data-letters></h1><p class="say" data-t="hp"></p>
+<div class="in"><p class="release-date" id="release-date">Coming to the App Store January 17, 2027</p><h1 data-t="h1" data-letters></h1><p class="say" data-t="hp"></p>
 <div class="row"><a class="b" href="#price" data-t="cta"></a><a class="b w" href="#trailer" data-t="watch"></a></div></div>
 <div class="crawl" aria-hidden="true"><b data-t="brk"></b><div id="crawl"></div></div></section>
 
@@ -174,5 +174,10 @@ footer output{font:400 clamp(46px,10vw,124px)/1 var(--big);color:var(--sun);font
 <script src="i18n.js"></script>
 <script src="data.js"></script>
 <script src="site.js"></script>
+<script>
+(function(){const d={"en": "Coming to the App Store January 17, 2027", "fr": "Bientôt sur l'App Store, le 17 janvier 2027", "de": "Ab 17. Januar 2027 im App Store", "it": "In arrivo sull'App Store il 17 gennaio 2027", "es": "Llega al App Store el 17 de enero de 2027", "pt-BR": "Chega à App Store em 17 de janeiro de 2027", "ja": "2027年1月17日 App Store 登場", "ko": "2027년 1월 17일 App Store 출시", "zh-Hans": "2027年1月17日登陆 App Store", "zh-Hant": "2027年1月17日登陸 App Store"};
+function sync(){const e=document.getElementById("release-date");if(e)e.textContent=d[document.documentElement.lang]||d.en}
+new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});sync();})();
+</script>
 </body>
 </html>

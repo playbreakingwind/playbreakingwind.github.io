@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Play Breaking Wind</title>
+<meta name="claude:search" content="Mock-up of the official website for Breaking Wind, a comedy tornado game for iPhone. A live tornado follows the visitor and steals letters, stickers, signs and cows off the page while Channel 6 News comments. Has a wall of game signs, ten towns, throwable stickers, a jukebox with original songs, a trailer and a price receipt, in ten languages.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="You are the tornado. A comedy about weather.">
 <link rel="icon" type="image/png" href="a/icon.png"><link rel="apple-touch-icon" href="a/icon.png">
@@ -34,7 +35,6 @@ html[lang="ja"]{--big:Bowlby,Big_ja,Impact,sans-serif}
 html[lang="ko"]{--big:Bowlby,Big_ko,Impact,sans-serif}
 html[lang="zh-Hans"]{--big:Bowlby,Big_sc,Impact,sans-serif}
 html[lang="zh-Hant"]{--big:Bowlby,Big_tc,Impact,sans-serif}
-.release-date{margin:0;color:var(--sun);font-weight:800;font-size:clamp(15px,1.5vw,19px);letter-spacing:.02em;text-shadow:0 1px 4px #000}
 </style>
 </head>
 <body>
@@ -67,7 +67,7 @@ h1{margin:0;font:400 clamp(44px,8.6vw,118px)/.94 var(--big);color:var(--paper);t
 <button class="snd" id="mot" type="button"></button><button class="snd" id="snd" type="button" aria-pressed="false"></button></nav>
 
 <section id="top"><video id="film" muted loop playsinline autoplay aria-hidden="true"></video>
-<div class="in"><p class="release-date" id="release-date">Coming to the App Store January 17, 2027</p><h1 data-t="h1" data-letters></h1><p class="say" data-t="hp"></p>
+<div class="in"><h1 data-t="h1" data-letters></h1><p class="say" data-t="hp"></p>
 <div class="row"><a class="b" href="#price" data-t="cta"></a><a class="b w" href="#trailer" data-t="watch"></a></div></div>
 <div class="crawl" aria-hidden="true"><b data-t="brk"></b><div id="crawl"></div></div></section>
 
@@ -116,6 +116,20 @@ h1{margin:0;font:400 clamp(44px,8.6vw,118px)/.94 var(--big);color:var(--paper);t
 <section id="stickers"><div class="in"><div class="hd"><h2 data-t="s_h" data-letters></h2><p class="say" data-t="s_p"></p></div><div class="sheet" id="sheet"></div></div></section>
 
 <style>
+#duo{background:#0d6a72;padding-bottom:clamp(70px,9vw,130px)}#duo::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 70%,#27a3a0,#0d6a7200)}#duo .in{display:grid;gap:16px;justify-items:center;text-align:center}#duo h2{text-shadow:0 5px 0 #06393e}
+.duo{position:relative;width:min(100%,840px);aspect-ratio:1140/820;margin:clamp(22px,4vw,48px) 0 26px;perspective:1900px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.duo:active{cursor:grabbing}.duo:focus-visible{outline-offset:12px}
+.duo .rig{position:absolute;inset:0;transform-style:preserve-3d}.duo .hf{--pk:repeating-linear-gradient(90deg,#0000 0 62px,#0005 62px 65px),linear-gradient(100deg,#b4713a,#8f5225 55%,#a8662f);position:absolute;top:0;bottom:0;width:50%;transform-style:preserve-3d}.duo .hf.l{left:0;transform-origin:100% 50%}.duo .hf.r{left:50%;transform-origin:0 50%}
+.duo .hf i,.duo .hf u{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--pk);border-radius:5px;box-shadow:inset 0 0 0 3px #5b3013,inset 0 5px 0 3px #d79a5d66}
+.duo .hf u{transform:rotateY(180deg);display:grid;place-items:center;font:400 clamp(70px,17vw,190px)/1 var(--big);color:#f5ecd6;text-decoration:none}
+.duo .hf b{position:absolute;inset:clamp(14px,2.5vw,26px);background:#000 0 0/200% 100%;box-shadow:0 0 0 3px #3e1f0b}.duo .l b{right:0}.duo .r b{left:0;background-position:100% 0}
+.duo .hf i::before{content:"";position:absolute;inset:clamp(3px,.6vw,7px);background:radial-gradient(circle at 42% 38%,#fff4c8 0 12%,#d8a436 40%,#7a5414 64%,#0000 66%) 0 0/clamp(9px,1.4vw,14px) clamp(9px,1.4vw,14px) no-repeat,radial-gradient(circle at 42% 38%,#fff4c8 0 12%,#d8a436 40%,#7a5414 64%,#0000 66%) 0 100%/clamp(9px,1.4vw,14px) clamp(9px,1.4vw,14px) no-repeat,radial-gradient(circle at 42% 38%,#fff4c8 0 12%,#d8a436 40%,#7a5414 64%,#0000 66%) 100% 0/clamp(9px,1.4vw,14px) clamp(9px,1.4vw,14px) no-repeat,radial-gradient(circle at 42% 38%,#fff4c8 0 12%,#d8a436 40%,#7a5414 64%,#0000 66%) 100% 100%/clamp(9px,1.4vw,14px) clamp(9px,1.4vw,14px) no-repeat}
+.duo .hf i::after{content:"";position:absolute;inset:0;background:#000;opacity:var(--dk,0);border-radius:5px}
+.duo .hf s{position:absolute;width:clamp(44px,9vw,92px);height:clamp(15px,2.6vw,27px);background:linear-gradient(#ffe08a,#c98f22 45%,#8a5c10);box-shadow:0 3px 4px #0007;backface-visibility:hidden;-webkit-backface-visibility:hidden}.duo .l s{right:0;clip-path:polygon(0 50%,22% 0,100% 0,100% 100%,22% 100%)}.duo .r s{left:0;clip-path:polygon(0 0,78% 0,100% 50%,78% 100%,0 100%)}.duo s:nth-of-type(1){top:9%}.duo s:nth-of-type(2){bottom:9%}
+#price .cmp{font-weight:800}footer .tm{font-size:13px;opacity:.72;max-width:52em}.badge{display:block}.badge img{height:56px;width:auto}
+</style>
+<section id="duo"><div class="in"><h2 data-t="u_h" data-letters></h2><p class="say" data-t="u_p"></p><div class="duo" id="fold" role="button" tabindex="0" aria-label="Fold the wooden sign"><div class="rig"><div class="hf l"><i><b></b></i><u>6</u><s></s><s></s></div><div class="hf r"><i><b></b></i><u>6</u><s></s><s></s></div></div></div><button class="b y" id="foldb" type="button" data-t="u_b"></button></div></section>
+
+<style>
 #music{background:#5b1638}#music::before{content:"";position:absolute;inset:0;background:radial-gradient(90% 70% at 24% 40%,#b0315e,#5b163800)}
 #music .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
 .pl{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;justify-items:center;text-align:center}.disc{all:unset;cursor:pointer;position:relative;width:min(78vw,430px);max-width:100%;aspect-ratio:1;border-radius:50%}.disc:focus-visible{outline:5px solid var(--sun)}
@@ -136,13 +150,13 @@ h1{margin:0;font:400 clamp(44px,8.6vw,118px)/.94 var(--big);color:var(--paper);t
 #price{background:#24406b}#price .in{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:clamp(28px,7vw,120px);align-items:center}#price .t{display:grid;gap:20px;justify-items:start}
 .rc{width:min(86vw,390px);margin:0 auto;background:#fffdf5;color:#26221c;padding:30px 26px 44px;transform:rotate(-2.4deg);font:600 16px/1.35 ui-monospace,Menlo,Consolas,monospace;filter:drop-shadow(0 26px 20px #0007);clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),96% 100%,92% calc(100% - 12px),88% 100%,84% calc(100% - 12px),80% 100%,76% calc(100% - 12px),72% 100%,68% calc(100% - 12px),64% 100%,60% calc(100% - 12px),56% 100%,52% calc(100% - 12px),48% 100%,44% calc(100% - 12px),40% 100%,36% calc(100% - 12px),32% 100%,28% calc(100% - 12px),24% 100%,20% calc(100% - 12px),16% 100%,12% calc(100% - 12px),8% 100%,4% calc(100% - 12px),0 100%)}
 .rc h3{font:400 25px/1 var(--big);text-align:center;margin:0 0 4px}.rc small{display:block;text-align:center;font-size:14px;margin-bottom:18px}.rc dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px 14px}.rc dd{margin:0;text-align:right;white-space:nowrap}.rc hr{border:0;border-top:2px dashed #26221c66;margin:16px 0}.rc .tot{font-size:21px;font-weight:800}
-@media(max-width:820px){#price .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){#price .in{grid-template-columns:minmax(0,1fr)}#price{padding-bottom:190px}}
 footer{background:#0b1322;padding:clamp(60px,8vw,110px) var(--pad) calc(150px + env(safe-area-inset-bottom,0px));text-align:center;display:grid;gap:18px;justify-items:center;position:relative;overflow:clip}
 footer output{font:400 clamp(46px,10vw,124px)/1 var(--big);color:var(--sun);font-variant-numeric:tabular-nums}footer h2{font-size:clamp(24px,3vw,38px)}footer .ln{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;margin-top:26px}footer .ln a{padding:10px 0}footer img{width:min(64vw,330px);margin-top:30px}
 </style>
 <section id="trailer"><div class="in"><div class="t"><h2 data-t="r_h" data-letters></h2><p class="say" data-t="r_p"></p><figure class="tvw"><video id="tv2" controls playsinline preload="none" poster="a/tr.webp"></video><figcaption data-t="tv_a"></figcaption></figure></div><figure><div class="ph"><video id="tv" controls playsinline preload="none" poster="a/trailer.webp" src="a/trailer.mp4"></video></div><figcaption data-t="tv_b"></figcaption></figure></div></section>
-<section id="price"><div class="in"><div class="rc"><h3 data-t="c_h"></h3><small data-t="c_s"></small><dl id="bill"></dl><hr><dl class="tot" id="tot"></dl></div><div class="t"><h2 data-t="p_h" data-letters></h2><p class="say" data-t="p_p"></p><span class="b" data-t="cta"></span></div></div></section>
-<footer><h2 data-t="f_h"></h2><output id="dmg">$0</output><button class="b w" id="fix" type="button" data-t="f_b"></button><p id="ty" class="say" role="status"></p><button id="logo" type="button" aria-label="Breaking Wind"><img src="a/logo.webp" alt="" width="700" height="530"></button><div class="sws"><button type="button" id="w_m"><span data-t="w_m"></span><i></i></button><button type="button" id="w_s"><span data-t="w_s"></span><i></i></button><button type="button" id="w_a"><span data-t="w_a"></span><i></i></button></div><div class="ln"><a id="press-link" href="presskit.html">Press kit</a><a id="trailer-link" href="trailer.html">Trailer</a><a href="privacy.html" data-t="f_1"></a><a href="terms.html" data-t="f_2"></a><a href="support.html" data-t="f_3"></a></div><p data-t="f_c"></p><p>© 2027 Breaking Wind. All rights reserved.</p><p style="font-size:12px;opacity:.6;max-width:44em">Duck, pig and sheep: “Oculus Audio Pack 01” by Oculus VR, LLC, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, trimmed.</p></footer>
+<section id="price"><div class="in"><div class="rc"><h3 data-t="c_h"></h3><small data-t="c_s"></small><dl id="bill"></dl><hr><dl class="tot" id="tot"></dl></div><div class="t"><h2 data-t="p_h" data-letters></h2><p class="say" data-t="p_p"></p><p class="cmp" data-t="cmp"></p><span class="b" data-t="cta"></span></div></div></section>
+<footer><h2 data-t="f_h"></h2><output id="dmg">$0</output><button class="b w" id="fix" type="button" data-t="f_b"></button><p id="ty" class="say" role="status"></p><button id="logo" type="button" aria-label="Breaking Wind"><img src="a/logo.webp" alt="" width="700" height="530"></button><div class="sws"><button type="button" id="w_m"><span data-t="w_m"></span><i></i></button><button type="button" id="w_s"><span data-t="w_s"></span><i></i></button><button type="button" id="w_a"><span data-t="w_a"></span><i></i></button></div><div class="ln"><a href="privacy.html" data-t="f_1"></a><a href="terms.html" data-t="f_2"></a><a href="support.html" data-t="f_3"></a><a href="https://playbreakingwind.github.io/presskit.html" data-t="f_4"></a></div><p data-t="f_c"></p><p>© 2027 Breaking Wind. All rights reserved.</p><p class="tm" data-t="tm"></p><p style="font-size:12px;opacity:.6;max-width:44em">Duck, pig and sheep: “Oculus Audio Pack 01” by Oculus VR, LLC, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>, trimmed.</p></footer>
 
 <style>
 #sky{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden;contain:strict}#sky canvas{position:absolute;left:0;top:0;z-index:5;will-change:transform}#sky .fl{position:absolute;left:0;top:0;will-change:transform;margin:0!important}
@@ -160,29 +174,5 @@ footer output{font:400 clamp(46px,10vw,124px)/1 var(--big);color:var(--sun);font
 <script src="i18n.js"></script>
 <script src="data.js"></script>
 <script src="site.js"></script>
-<script>
-(function(){
- const d={"en": {"press": "Press kit", "trailer": "Trailer", "release": "Coming to the App Store January 17, 2027", "pressLang": "en"}, "fr": {"press": "Dossier de presse", "trailer": "Bande-annonce", "release": "Bientôt sur l'App Store, le 17 janvier 2027", "pressLang": "fr"}, "de": {"press": "Pressekit", "trailer": "Trailer", "release": "Ab 17. Januar 2027 im App Store", "pressLang": "de"}, "it": {"press": "Cartella stampa", "trailer": "Trailer", "release": "In arrivo sull'App Store il 17 gennaio 2027", "pressLang": "it"}, "es": {"press": "Kit de prensa", "trailer": "Tráiler", "release": "Llega al App Store el 17 de enero de 2027", "pressLang": "es-MX"}, "pt-BR": {"press": "Kit de imprensa", "trailer": "Trailer", "release": "Chega à App Store em 17 de janeiro de 2027", "pressLang": "pt-BR"}, "ja": {"press": "プレスキット", "trailer": "トレーラー", "release": "2027年1月17日 App Store 登場", "pressLang": "ja"}, "ko": {"press": "프레스 킷", "trailer": "트레일러", "release": "2027년 1월 17일 App Store 출시", "pressLang": "ko"}, "zh-Hans": {"press": "媒体资料包", "trailer": "预告片", "release": "2027年1月17日登陆 App Store", "pressLang": "zh-Hans"}, "zh-Hant": {"press": "媒體資料包", "trailer": "預告片", "release": "2027年1月17日登陸 App Store", "pressLang": "zh-Hant"}};
- function sync(){
-   const l=document.documentElement.lang;
-   const v=d[l]||d.en;
-   document.getElementById('release-date').textContent=v.release;
-   const p=document.getElementById('press-link'),t=document.getElementById('trailer-link');
-   p.textContent=v.press;t.textContent=v.trailer;
-   p.href='presskit.html?lang='+encodeURIComponent(v.pressLang);
-   t.href='trailer.html?lang='+encodeURIComponent(v.pressLang);
- }
- try{
-   const q=new URLSearchParams(location.search).get('lang');
-   if(q){
-     const l=q.toLowerCase()==='es-mx'||q.toLowerCase()==='es'?'es':q;
-     if(d[l]){const sel=document.getElementById('lang');sel.value=l;sel.dispatchEvent(new Event('change',{bubbles:true}));}
-   }
- }catch(e){}
- new MutationObserver(sync).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
- document.getElementById('lang').addEventListener('change',sync);
- sync();
-})();
-</script>
 </body>
 </html>

@@ -105,6 +105,19 @@ for(const w of['signs','soon'])$(w).addEventListener('click',e=>{const b=e.targe
 const fin=(h)=>{h.e.classList.remove('gone');h.e.classList.add('bk');setTimeout(()=>h.e.classList.remove('bk'),600)};
 $('fix').onclick=()=>{fx('cheer',.5);for(const a of AIR)a.n.remove();AIR.length=0;HID.forEach((h,i)=>setTimeout(fin,i*25,h));HID=[];for(const s of document.querySelectorAll('.free')){const o=s.home;s.classList.remove('free');s.style.left=s.style.top='';o.append(s)}const d0=dmg,q=performance.now(),f=()=>{const k=Math.min(1,(performance.now()-q)/1100);dmg=Math.round(d0*(1-k));money();k<1&&requestAnimationFrame(f)};f();$('ty').textContent=T[lang].ty;say(8663,1)};
 
+// ---- it folds. Drag it shut or press the button, let go and it snaps open and throws something
+{const F=$('fold'),[lh,rh]=F.querySelectorAll('.hf'),li=lh.firstElementChild,ri=rh.firstElementChild,lp=li.firstElementChild,rp=ri.firstElementChild,K=['cow','pig','sheep','cow2','penguin','gnome','bull'];let an=0,ca=0,n=-1,k=0,d=null,bs=0;
+const scr=()=>{n=(n+1)%6;lp.style.backgroundImage=rp.style.backgroundImage=`url(a/d${n}.webp)`},set=v=>{an=v;lh.style.transform=`rotateY(${v*.5}deg)`;rh.style.transform=`rotateY(${-v*.5}deg)`;li.style.setProperty('--dk',Math.min(.75,v/190));ri.style.setProperty('--dk',Math.min(.75,v/190))};
+const to=(v,ms,e)=>new Promise(y=>{const a0=an,q=performance.now(),my=++ca;(function f(){if(my!=ca)return y(0);const u=Math.min(1,(performance.now()-q)/ms);set(a0+(v-a0)*e(u));u<1?requestAnimationFrame(f):y(1)})()});
+const snap=async()=>{const pw=Math.min(1,an/120);fx('whoosh',.6);fx('thock',.5);const p=to(0,still?1:230,u=>{const c=2.4;return 1+(c+1)*Math.pow(u-1,3)+c*Math.pow(u-1,2)});if(pw>.25){const r=F.getBoundingClientRect(),c=K[k++%7],e=document.createElement('img');e.src=`a/o_${c}.webp`;e.alt='';if(still)return;const z=Math.min(170,r.width*.34);e.className='fl';e.style.cssText=`width:${z}px;height:${z}px;object-fit:contain`;sky.append(e);fx(...(NZ[c]||['bonk',.5]));
+ AIR.push({n:e,w:z,h:z,x:r.left+r.width/2,y:r.top+r.height*.45,a:0,y0:0,u:0,life:5,s:3,ht:.4,rt:0,rs:R(4,8)*(Math.random()<.5?-1:1),f:1,sc:1,fo:0,vx:R(160,520)*(Math.random()<.5?-1:1)*pw,vy:-R(900,1250)*Math.max(.6,pw)})}await p};
+const fold=async()=>{if(bs)return;bs=1;fx('creak',.5);if(still){scr();bs=0;return}await to(128,430,u=>u*u*(3-2*u));await new Promise(y=>setTimeout(y,170));scr();await snap();bs=0};
+$('foldb').onclick=fold;F.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();fold()}};
+F.addEventListener('pointerdown',e=>{if(bs)return;e.stopPropagation();const r=F.getBoundingClientRect();ca++;d={id:e.pointerId,x:e.clientX,s:e.clientX<r.left+r.width/2?1:-1,w:r.width,m:0};try{F.setPointerCapture(e.pointerId)}catch(_){}});
+F.addEventListener('pointermove',e=>{if(!d||e.pointerId!=d.id)return;const q=(e.clientX-d.x)*d.s;if(!d.m&&q>8){d.m=1;fx('creak',.4)}if(d.m)set(Math.max(0,Math.min(150,q/d.w*330)))});
+const end=e=>{if(!d||e.pointerId!=d.id)return;const m=d.m;d=null;if(!m){if(e.type=='pointerup')fold();return}bs=1;if(an>70)scr();snap().then(()=>bs=0)};F.addEventListener('pointerup',end);F.addEventListener('pointercancel',end);scr();set(0);
+let once=0;new IntersectionObserver(L=>{if(L[L.length-1].isIntersecting&&!once&&!still){once=1;setTimeout(fold,700)}},{threshold:.75}).observe(F)}
+
 // ---- peel a sticker, throw it, it sticks
 $('sheet').addEventListener('pointerdown',down);document.addEventListener('pointerdown',e=>{if(e.target.classList.contains('free'))down(e)});
 function down(e){const s=e.target.closest('.st');if(!s||s.classList.contains('gone')||drag)return;e.preventDefault();const r=s.getBoundingClientRect();if(!s.classList.contains('free')){s.home=s.parentElement;const z=s.offsetWidth;s.style.setProperty('--z',z+'px');document.body.append(s);s.classList.add('free')}
